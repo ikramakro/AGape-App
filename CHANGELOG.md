@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- 2025-02-11: refactor(db): remove dead code
 - 2024-09-26: fix(api): add rate limiting
 - 2022-07-01: refactor(middleware): correct response status codes
 - 2023-06-07: docs(routes): handle empty payload
